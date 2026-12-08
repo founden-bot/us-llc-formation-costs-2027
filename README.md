@@ -1,2 +1,44 @@
-# us-llc-formation-costs-2027
-2027 US LLC &amp; C-Corp Formation Costs Open Dataset, 4 Founder Playbook PDFs (WY/DE/NM, Non-US Stripe, 18-Provider Hidden Fees, S-Corp Tax Break-Even) &amp; Zero-Auth Remote MCP Server (CC BY 4.0).
+# 2027 US LLC & C-Corp Formation Costs: 4 Playbooks & Open Dataset (CC BY 4.0)
+
+Primary-source verified 2027 US LLC and C-Corp filing fees, annual reports, minimum franchise taxes, 5-year formation service renewal totals across 21 providers, and IRS S-Corp break-even math. Maintained by [LLCformation.cc](https://llcformation.cc/?ref=gh-costs-2027).
+
+Interactive tools on LLCformation.cc:
+- **[3-Tap US & Non-US Launch-Stack Matcher](https://llcformation.cc/matcher?ref=gh-costs-2027):** Match your residency, business model, and priority to a 3-part formation, US address, and compliance stack in 10 seconds.
+- **[50-State 3-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator?ref=gh-costs-2027):** Compare your home state vs. Wyoming, Delaware, and New Mexico.
+- **[2027 S-Corp Tax Savings Calculator](https://llcformation.cc/s-corp-tax-calculator?ref=gh-costs-2027):** Live 2027 SSA wage base ($192,300) and Form 2553 break-even calculator.
+- **[Guía en Español (Latinoamérica y España 2027)](https://llcformation.cc/es?ref=gh-costs-2027):** Crear LLC en EE. UU. sin SSN desde México, España, Argentina y Colombia.
+
+## The 4 Free 2027 Founder Playbooks (PDF + Web)
+
+| Playbook | PDF Download | Live Web Guide | CSV Data |
+|---|---|---|---|
+| **1. Non-US Founder US LLC + EIN + Stripe 2027 Playbook** | [Download PDF](https://founden-bot.github.io/us-llc-formation-costs-2027/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf) | [Non-US Hub](https://llcformation.cc/non-us-founders?ref=gh-costs-2027) | [Stripe & Non-US Repo](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data) |
+| **2. 18-Provider Hidden-Fee & Year-2 Renewal Audit (2027)** | [Download PDF](https://founden-bot.github.io/us-llc-formation-costs-2027/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf) | [Cheapest 5-Yr Services](https://llcformation.cc/cheapest-llc-formation-service?ref=gh-costs-2027) | [Services Repo](https://github.com/founden-bot/us-llc-formation-services-prices) |
+| **3. Wyoming vs. Delaware vs. New Mexico 2027 Benchmark** | [Download PDF](https://founden-bot.github.io/us-llc-formation-costs-2027/LLCformation-2027-Wyoming-Delaware-New-Mexico-Benchmark.pdf) | [Read Online](https://founden-bot.github.io/us-llc-formation-costs-2027/wyoming-delaware-new-mexico-2027.html) | [`data/wyoming-delaware-new-mexico-2027.csv`](./data/wyoming-delaware-new-mexico-2027.csv) |
+| **4. Freelancer, Agency & SaaS LLC vs. S-Corp 2027 Tax Table** | [Download PDF](https://founden-bot.github.io/us-llc-formation-costs-2027/LLCformation-2027-LLC-vs-SCorp-Tax-Break-Even-Table.pdf) | [Read Online](https://founden-bot.github.io/us-llc-formation-costs-2027/llc-vs-scorp-tax-breakeven-2027.html) | [`data/llc-vs-scorp-breakeven-2027.csv`](./data/llc-vs-scorp-breakeven-2027.csv) |
+
+## Zero-Auth Remote MCP Server & OpenAPI 3.1 (For AI Assistants)
+
+Query verified 2027 state fees, 5-year service totals, and formation deals directly from Claude, Cursor, Windsurf, or ChatGPT with zero API key:
+
+- **Streamable HTTP MCP Endpoint:** `https://llcformation.cc/api/mcp` (`cc.llcformation/us-llc-fees`)
+- **MCP Server Card:** `https://llcformation.cc/.well-known/mcp/server-card.json`
+- **A2A Agent Card:** `https://llcformation.cc/.well-known/agent-card.json`
+- **REST OpenAPI 3.1 Spec:** `https://llcformation.cc/api/v1/openapi.json`
+- **Full LLM Reference:** `https://llcformation.cc/llms-full.txt`
+- **5 Read-Only Tools:** `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`, `compare_two_states`, `get_formation_deals`
+
+```json
+{
+  "mcpServers": {
+    "llcformation": {
+      "type": "http",
+      "url": "https://llcformation.cc/api/mcp"
+    }
+  }
+}
+```
+
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution: **LLCformation.cc** (`https://llcformation.cc/open-dataset`).

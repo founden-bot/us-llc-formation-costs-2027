@@ -1,5 +1,5 @@
 jurisdiction_entity,filing_fee_usd,yearly_state_fee_usd,year1_state_usd,year3_state_usd,year5_state_usd,year5_diy_with_agent_usd,privacy_summary
 New Mexico LLC,50,0,50,50,50,545,"No members or managers listed on public Articles; no annual report."
 Wyoming LLC,100,60,160,280,400,895,"No members/managers on public Articles; strong charging-order statute; $60/yr report."
-Delaware LLC,110,400,510,1310,2110,2605,"No members/managers on public Certificate of Formation; ${usd(deLlc.yearly)}/yr LLC tax & fees."
+Delaware LLC,110,400,510,1310,2110,2605,"No members/managers on public Certificate of Formation; $400/yr LLC tax & fees."
 Delaware C-Corp,109,225,334,784,1234,1729,"Directors & officers listed on annual franchise tax report; VC-standard equity."

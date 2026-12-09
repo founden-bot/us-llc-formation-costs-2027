@@ -43,6 +43,10 @@ Query verified 2027 state fees, 5-year service totals, and formation deals direc
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution: **LLCformation.cc** (`https://llcformation.cc/open-dataset`).
 
+## v2027.3 Update (December 9, 2026): delayed effective dates from each state's own law
+
+The longest delay a state allows before an LLC's start date is now quoted from that state's own statute or filing office for 41 of 51 jurisdictions, with the address of the page in `delayed_effective_date_source_url`. California, Alaska, Connecticut, Hawaii and Minnesota allow no later start date on the articles, so a January 1, 2027 start means filing on or after January 1. Utah allows 90 days, not 60. A state whose limit is not yet confirmed is left blank rather than guessed.
+
 ## v2027.2 Update: 50-State Filing, Annual Report & Delayed-Effective-Date Dataset
 
 - **CSV download:** [`data/2027-50-state-llc-filing-annual-delayed-effective-dates.csv`](data/2027-50-state-llc-filing-annual-delayed-effective-dates.csv) ([GitHub Pages direct CSV](https://founden-bot.github.io/us-llc-formation-costs-2027/2027-50-state-llc-filing-annual-delayed-effective-dates.csv))

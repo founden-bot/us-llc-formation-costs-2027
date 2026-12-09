@@ -42,3 +42,12 @@ Query verified 2027 state fees, 5-year service totals, and formation deals direc
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution: **LLCformation.cc** (`https://llcformation.cc/open-dataset`).
+
+## v2027.2 Update: 50-State Filing, Annual Report & Delayed-Effective-Date Dataset
+
+- **CSV download:** [`data/2027-50-state-llc-filing-annual-delayed-effective-dates.csv`](data/2027-50-state-llc-filing-annual-delayed-effective-dates.csv) ([GitHub Pages direct CSV](https://founden-bot.github.io/us-llc-formation-costs-2027/2027-50-state-llc-filing-annual-delayed-effective-dates.csv))
+- **JSON download:** [`data/2027-50-state-llc-filing-annual-delayed-effective-dates.json`](data/2027-50-state-llc-filing-annual-delayed-effective-dates.json) ([GitHub Pages direct JSON](https://founden-bot.github.io/us-llc-formation-costs-2027/2027-50-state-llc-filing-annual-delayed-effective-dates.json))
+- **Interactive 3-Tap Launch-Stack Matcher:** https://llcformation.cc/matcher
+- **Free Embeddable 50-State LLC Cost Calculator (CC BY 4.0 iframe):** https://llcformation.cc/embed/llc-cost-calculator
+- **December vs January 2027 Delayed Effective Date Guide:** https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
+- **Top-10 Verified 2027 State Fee Tables:** [Wyoming](https://llcformation.cc/states/wyoming) · [Delaware](https://llcformation.cc/states/delaware) · [New Mexico](https://llcformation.cc/states/new-mexico) · [Florida](https://llcformation.cc/states/florida) · [Texas](https://llcformation.cc/states/texas) · [California](https://llcformation.cc/states/california) · [New York](https://llcformation.cc/states/new-york) · [Nevada](https://llcformation.cc/states/nevada) · [Ohio](https://llcformation.cc/states/ohio) · [Georgia](https://llcformation.cc/states/georgia)

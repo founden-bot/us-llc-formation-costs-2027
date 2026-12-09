@@ -51,3 +51,9 @@ Query verified 2027 state fees, 5-year service totals, and formation deals direc
 - **Free Embeddable 50-State LLC Cost Calculator (CC BY 4.0 iframe):** https://llcformation.cc/embed/llc-cost-calculator
 - **December vs January 2027 Delayed Effective Date Guide:** https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
 - **Top-10 Verified 2027 State Fee Tables:** [Wyoming](https://llcformation.cc/states/wyoming) · [Delaware](https://llcformation.cc/states/delaware) · [New Mexico](https://llcformation.cc/states/new-mexico) · [Florida](https://llcformation.cc/states/florida) · [Texas](https://llcformation.cc/states/texas) · [California](https://llcformation.cc/states/california) · [New York](https://llcformation.cc/states/new-york) · [Nevada](https://llcformation.cc/states/nevada) · [Ohio](https://llcformation.cc/states/ohio) · [Georgia](https://llcformation.cc/states/georgia)
+
+## Interactive Tools, Verified Offers & Partnerships
+- **3-Tap Launch-Stack Matcher:** https://llcformation.cc/matcher
+- **Embeddable 50-State Calculator Widget (1-click iframe):** https://llcformation.cc/embed/llc-cost-calculator
+- **Verified 2027 Formation Codes & Direct Offers:** https://llcformation.cc/codes
+- **CPA, Attorney & Newsletter Partnerships (Q1 2027):** https://llcformation.cc/sponsor

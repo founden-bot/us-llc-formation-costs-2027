@@ -3,10 +3,28 @@
 Primary-source verified 2027 US LLC and C-Corp filing fees, annual reports, minimum franchise taxes, 5-year formation service renewal totals across 21 providers, and IRS S-Corp break-even math. Maintained by [LLCformation.cc](https://llcformation.cc/?ref=gh-costs-2027).
 
 Interactive tools on LLCformation.cc:
-- **[3-Tap US & Non-US Launch-Stack Matcher](https://llcformation.cc/matcher?ref=gh-costs-2027):** Match your residency, business model, and priority to a 3-part formation, US address, and compliance stack in 10 seconds.
-- **[50-State 3-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator?ref=gh-costs-2027):** Compare your home state vs. Wyoming, Delaware, and New Mexico.
-- **[2027 S-Corp Tax Savings Calculator](https://llcformation.cc/s-corp-tax-calculator?ref=gh-costs-2027):** Live 2027 SSA wage base ($192,300) and Form 2553 break-even calculator.
+- **[3-Tap US & Non-US Launch-Stack Matcher](https://llcformation.cc/jan-1-2027-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027):** Match your residency, business model, and priority to a 3-part formation, US address, and compliance stack in 10 seconds.
+- **[50-State 3-Year LLC Cost Calculator](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027):** Compare your home state vs. Wyoming, Delaware, and New Mexico.
+- **[2027 S-Corp Tax Savings Calculator](https://llcformation.cc/s-corp-vs-llc?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027):** Live 2027 SSA wage base ($192,300) and Form 2553 break-even calculator.
 - **[Guía en Español (Latinoamérica y España 2027)](https://llcformation.cc/es?ref=gh-costs-2027):** Crear LLC en EE. UU. sin SSN desde México, España, Argentina y Colombia.
+
+
+## January 1, 2027 Founder Corridor Playbooks & Embeddable 50-State Widget (CC BY 4.0)
+
+Forming in December 2026 with a January 1, 2027 delayed effective date avoids a 2026 stub tax year (saving Delaware's $400 annual LLC tax and pushing initial foreign-owned LLC IRS Form 5472 filings from April 15, 2027 to April 15, 2028):
+
+- **Main 2027 Guide & Timing Cutoffs:** [Starting a US LLC in 2027](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) | [December vs January 1, 2027 Delayed Effective Dates](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)
+- **All 6 Regional Jan 1, 2027 Launch Stacks:** [Hub](https://llcformation.cc/jan-1-2027-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [EU & EEA Founders](https://llcformation.cc/jan-1-2027-llc-stack/eu-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [UK Founders (HMRC Hybrid Rules)](https://llcformation.cc/jan-1-2027-llc-stack/uk-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [LATAM Founders](https://llcformation.cc/jan-1-2027-llc-stack/latam-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [Canadian Founders (CRA Trap)](https://llcformation.cc/jan-1-2027-llc-stack/canada-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [Australian Founders (ATO Div 830)](https://llcformation.cc/jan-1-2027-llc-stack/australia-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [US Resident Founders](https://llcformation.cc/jan-1-2027-llc-stack/us-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)
+- **Live 50-State Fees & Delayed-Date JSON Feed:** [`https://llcformation.cc/api/v1/llc-fees`](https://llcformation.cc/api/v1/llc-fees) (zero auth, CORS `*`, CC BY 4.0)
+
+### Free Embeddable 2027 50-State LLC Cost & Deadline Widget (Zero Signup)
+
+CPA firms, startup newsletters, and founder guides can embed the live 50-state lookup widget directly:
+
+```html
+<iframe src="https://llcformation.cc/embed/llc-cost-deadline-widget?state=wyoming&nonus=1" title="2027 50-State LLC Cost & Deadline Widget by LLCformation.cc" width="100%" height="430" style="border:0;border-radius:12px;max-width:680px;" loading="lazy"></iframe>
+<p style="font-size:12px;margin-top:6px;">2027 50-state LLC fee &amp; deadline data by <a href="https://llcformation.cc/jan-1-2027-llc-stack" rel="noopener">LLCformation.cc</a> (CC BY 4.0).</p>
+```
 
 ## The 4 Free 2027 Founder Playbooks (PDF + Web)
 

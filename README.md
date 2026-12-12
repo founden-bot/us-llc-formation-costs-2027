@@ -69,13 +69,27 @@ The longest delay a state allows before an LLC's start date is now quoted from t
 
 - **CSV download:** [`data/2027-50-state-llc-filing-annual-delayed-effective-dates.csv`](data/2027-50-state-llc-filing-annual-delayed-effective-dates.csv) ([GitHub Pages direct CSV](https://founden-bot.github.io/us-llc-formation-costs-2027/2027-50-state-llc-filing-annual-delayed-effective-dates.csv))
 - **JSON download:** [`data/2027-50-state-llc-filing-annual-delayed-effective-dates.json`](data/2027-50-state-llc-filing-annual-delayed-effective-dates.json) ([GitHub Pages direct JSON](https://founden-bot.github.io/us-llc-formation-costs-2027/2027-50-state-llc-filing-annual-delayed-effective-dates.json))
-- **Interactive 3-Tap Launch-Stack Matcher:** https://llcformation.cc/matcher
-- **Free Embeddable 50-State LLC Cost Calculator (CC BY 4.0 iframe):** https://llcformation.cc/embed/llc-cost-calculator
+- **Interactive 3-Tap Launch-Stack Matcher:** https://llcformation.cc/jan-1-2027-llc-stack
+- **Free Embeddable 50-State LLC Cost Calculator (CC BY 4.0 iframe):** https://llcformation.cc/embed/llc-cost-deadline-widget
 - **December vs January 2027 Delayed Effective Date Guide:** https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
 - **Top-10 Verified 2027 State Fee Tables:** [Wyoming](https://llcformation.cc/states/wyoming) · [Delaware](https://llcformation.cc/states/delaware) · [New Mexico](https://llcformation.cc/states/new-mexico) · [Florida](https://llcformation.cc/states/florida) · [Texas](https://llcformation.cc/states/texas) · [California](https://llcformation.cc/states/california) · [New York](https://llcformation.cc/states/new-york) · [Nevada](https://llcformation.cc/states/nevada) · [Ohio](https://llcformation.cc/states/ohio) · [Georgia](https://llcformation.cc/states/georgia)
 
 ## Interactive Tools, Verified Offers & Partnerships
-- **3-Tap Launch-Stack Matcher:** https://llcformation.cc/matcher
-- **Embeddable 50-State Calculator Widget (1-click iframe):** https://llcformation.cc/embed/llc-cost-calculator
+- **3-Tap Launch-Stack Matcher:** https://llcformation.cc/jan-1-2027-llc-stack
+- **Embeddable 50-State Calculator Widget (1-click iframe):** https://llcformation.cc/embed/llc-cost-deadline-widget
 - **Verified 2027 Formation Codes & Direct Offers:** https://llcformation.cc/codes
 - **CPA, Attorney & Newsletter Partnerships (Q1 2027):** https://llcformation.cc/sponsor
+
+
+## 2027 Open-Access Benchmark PDFs & Multilingual Guides (CC BY 4.0)
+
+Permanent Internet Archive open-data editions (verified December 2026 official state & provider schedules):
+
+- **English (Stripe Atlas Alternatives: Wyoming LLC vs Delaware C-Corp):** https://archive.org/details/llcformation-2027-stripe-atlas-alternatives-non-us-benchmark | Live board: https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+- **English (Jan 1, 2027 Delayed Effective Date, IRS Form 5472 & 50-State CSV):** https://archive.org/details/llcformation-2027-jan1-delayed-effective-date-form-5472-guide | Live guide: https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+- **Português (Brasil : Abrir LLC nos EUA 2027):** https://archive.org/details/llcformation-guia-2027-abrir-llc-eua-brasil-custos-reais | Live guide: https://llcformation.cc/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+- **Español (Latinoamérica : Costo Real LLC en EE. UU. 2027):** https://archive.org/details/llcformation-guia-2027-costo-real-abrir-llc-eeuu-latinoamerica | Live guide: https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+- **日本語 (日本から米国LLC・デラウェアC-Corp設立費用 2027):** https://archive.org/details/llcformation-2027-japan-us-llc-delaware-ccorp-cost-guide-ja | Live guide: https://llcformation.cc/ja/america-llc-setsuritsu-hiyou?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+- **Français (Créer une LLC aux États-Unis 2027):** https://archive.org/details/llcformation-guide-2027-creer-llc-etats-unis-cout-reel-fr | Live guide: https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+- **All 62 State-vs-State 5-Year Statutory Cost Rankings:** https://llcformation.cc/compare?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+- **Post-LLC Bookkeeping, Form 5472 & Banking Stack:** https://llcformation.cc/post-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=archive-2027

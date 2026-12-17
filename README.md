@@ -1,4 +1,6 @@
 # 2027 US LLC & C-Corp Formation Costs: 4 Playbooks & Open Dataset (CC BY 4.0)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-us-llc-formation-costs-2027-b2b2850a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-us-llc-formation-costs-2027-b2b2850a)
+
 
 Primary-source verified 2027 US LLC and C-Corp filing fees, annual reports, minimum franchise taxes, 5-year formation service renewal totals across 21 providers, and IRS S-Corp break-even math. Maintained by [LLCformation.cc](https://llcformation.cc/?ref=gh-costs-2027).
 

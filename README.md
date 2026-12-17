@@ -93,3 +93,21 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 - **Français (Créer une LLC aux États-Unis 2027):** https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/blob/main/pdfs/LLCformation-Guide-2027-Creer-LLC-Etats-Unis-FR.pdf | Live guide: https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **All 62 State-vs-State 5-Year Statutory Cost Rankings:** https://llcformation.cc/compare?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **Post-LLC Bookkeeping, Form 5472 & Banking Stack:** https://llcformation.cc/post-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+
+## Open-Web Reference Mirrors & MCP v1.2.0 (17 Dec 2026)
+
+- **Remote MCP Server v1.2.0 (22 zero-auth tools, including `compare_form_5472_filers`):** `https://llcformation.cc/api/mcp`
+- **A2A Agent Discovery:** `https://llcformation.cc/.well-known/agent-card.json` and `https://llcformation.cc/.well-known/agent.json`
+- **Open JSON Dataset (all 51 jurisdictions, 22 services & Form 5472 specialists):** `https://llcformation.cc/api/v1/dataset.json`
+- **Standalone Form 5472 Filers (2027):** 5472Direct ($149 self-send / $199 IRS-faxed; verified code `LLCFORMATION10` for 10% off first filing), US LLC Filings ($299), Form5472.online ($399) -> https://llcformation.cc/non-us-founders/form-5472
+
+### Permanent Open-Web Reference Sheets (Telegra.ph, CC BY 4.0)
+- [December 2026 vs. January 1, 2027 US LLC Filing: 50-State Delayed Effective Date & Tax Audit](https://telegra.ph/December-2026-vs-January-1-2027-US-LLC-Filing-50-State-Delayed-Effective-Date--Tax-Audit-12-17)
+- [IRS Form 5472 & Pro Forma Form 1120 (2027): $25,000 Penalty Rules, Deadlines & Verified Specialist Filers](https://telegra.ph/IRS-Form-5472--Pro-Forma-Form-1120-2027-25000-Penalty-Rules-Deadlines--Verified-Specialist-Filers-12-17)
+- [2027 US LLC 50-State Official Filing Fee & 5-Year Total Benchmark (All 50 States + DC)](https://telegra.ph/2027-US-LLC-50-State-Official-Filing-Fee--5-Year-Total-Benchmark-All-50-States--DC-12-17)
+- [Stripe Atlas Alternatives for Non-US Founders (2027): Verified 5-Year Wyoming LLC vs. Delaware C-Corp Math](https://telegra.ph/Stripe-Atlas-Alternatives-for-Non-US-Founders-2027-Verified-5-Year-Wyoming-LLC-vs-Delaware-C-Corp-Math-12-17)
+- [How to Get a US LLC EIN Without an SSN or ITIN in 2027 ($0 IRS Form SS-4 Phone & Fax Guide)](https://telegra.ph/How-to-Get-a-US-LLC-EIN-Without-an-SSN-or-ITIN-in-2027-0-IRS-Form-SS-4-Phone--Fax-Guide-12-17)
+- [US LLC & Stripe from Unsupported Countries (2027): South Korea, Pakistan, Argentina, Colombia, Nigeria & 25 Markets](https://telegra.ph/US-LLC--Stripe-from-Unsupported-Countries-2027-South-Korea-Pakistan-Argentina-Colombia-Nigeria--25-Markets-12-17)
+- [2027 US LLC Formation Services 5-Year Renewal Audit: Year-1 Teasers vs. Real 5-Year Totals](https://telegra.ph/2027-US-LLC-Formation-Services-5-Year-Renewal-Audit-Year-1-Teasers-vs-Real-5-Year-Totals-12-17)
+- [Guia 2027: Costo Real de Abrir una LLC en EE. UU. desde Latinoamerica o Espana y Formulario 5472](https://telegra.ph/Guia-2027-Costo-Real-de-Abrir-una-LLC-en-EE-UU-desde-Latinoamerica-o-Espana-y-Formulario-5472-12-17)
+- [2027년 한국에서 미국 LLC 설립 및 Stripe 연동 실제 비용 총정리 (와이오밍·델라웨어·EIN·Form 5472)](https://telegra.ph/2027년-한국에서-미국-LLC-설립-및-Stripe-연동-실제-비용-총정리-와이오밍델라웨어EINForm-5472-12-17)

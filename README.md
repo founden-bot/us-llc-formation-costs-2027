@@ -111,3 +111,15 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 - [2027 US LLC Formation Services 5-Year Renewal Audit: Year-1 Teasers vs. Real 5-Year Totals](https://telegra.ph/2027-US-LLC-Formation-Services-5-Year-Renewal-Audit-Year-1-Teasers-vs-Real-5-Year-Totals-12-17)
 - [Guia 2027: Costo Real de Abrir una LLC en EE. UU. desde Latinoamerica o Espana y Formulario 5472](https://telegra.ph/Guia-2027-Costo-Real-de-Abrir-una-LLC-en-EE-UU-desde-Latinoamerica-o-Espana-y-Formulario-5472-12-17)
 - [2027년 한국에서 미국 LLC 설립 및 Stripe 연동 실제 비용 총정리 (와이오밍·델라웨어·EIN·Form 5472)](https://telegra.ph/2027년-한국에서-미국-LLC-설립-및-Stripe-연동-실제-비용-총정리-와이오밍델라웨어EINForm-5472-12-17)
+
+## Wave 4 Permanent 2027 PDF Deposits (Internet Archive, Dec 18 2026)
+
+All 24 house-styled CC BY 4.0 2027 US LLC benchmark reports are archived permanently on Internet Archive (35 total live items) and cross-linked to the live calculators at [llcformation.cc](https://llcformation.cc/open-dataset):
+
+- [2027 US LLC Forms & Signatures Checklist (Articles, Operating Agreement, Form SS-4, Form 1583, Form 2553, Form 5472)](https://archive.org/details/llcformation-2027-us-llc-forms-signatures-checklist) -> [Live LLC Checklist](https://llcformation.cc/llc-checklist)
+- [2027 US LLC Business Bank Account & KYC Approval Guide (50-State Data & Jan 1 Delayed Date)](https://archive.org/details/llcformation-2027-us-llc-business-bank-account-kyc-guide) -> [Live Banking KYC Guide](https://llcformation.cc/llc-business-bank-account)
+- [2027 Korea US LLC, Stripe & Form 5472 Guide (KO)](https://archive.org/details/llcformation-2027-korea-us-llc-stripe-form-5472-guide-ko) -> [South Korea Stripe US LLC Page](https://llcformation.cc/non-us-founders/stripe/south-korea)
+- [2027 LLC vs S-Corp Tax Break-Even Table & Form 2553 March 15 Deadline](https://archive.org/details/llcformation-2027-llc-vs-scorp-tax-break-even-table) -> [Live LLC vs S-Corp Guide](https://llcformation.cc/s-corp-vs-llc)
+- [2027 LLC Formation Service Hidden-Fee & Year-2 Renewal Audit](https://archive.org/details/llcformation-2027-llc-service-hidden-fee-audit) -> [5-Year Service Comparison](https://llcformation.cc/cheapest-llc-formation-service)
+- [2027 Vietnam US LLC, Stripe & Form 5472 Guide (VI)](https://archive.org/details/llcformation-2027-vietnam-us-llc-stripe-form-5472-guide-vi) -> [Vietnamese Cost Guide](https://llcformation.cc/vi/chi-phi-thanh-lap-llc-tai-my)
+- [2027 Arabic US LLC, Stripe & Form 5472 Guide (AR)](https://archive.org/details/llcformation-2027-arabic-us-llc-stripe-form-5472-guide-ar) -> [Arabic Cost Guide](https://llcformation.cc/ar/taklifat-tasis-llc-fi-amrika)

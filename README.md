@@ -129,3 +129,15 @@ All 24 house-styled CC BY 4.0 2027 US LLC benchmark reports are archived permane
 - **DOI:** `10.5281/zenodo.25403108` ([Zenodo Record 25403108](https://zenodo.org/records/25403108), CC BY 4.0)
 - **Bundle (5 PDFs):** US LLC Forms & Signatures Checklist, US LLC Business Bank Account KYC Guide, Korea-US LLC Stripe & Form 5472 Guide (KO), LLC vs S-Corp Tax Break-Even Table, and LLC Service Hidden Fee Audit.
 - **Canonical web guides:** [LLC Checklist](https://llcformation.cc/llc-checklist) | [LLC Business Bank Account](https://llcformation.cc/llc-business-bank-account) | [South Korea Stripe & LLC Guide](https://llcformation.cc/non-us-founders/stripe/south-korea) | [S-Corp vs LLC](https://llcformation.cc/s-corp-vs-llc)
+
+## January 1, 2027 Filing Kit & 1-Line Partner Embed Widget (CC BY 4.0)
+
+- **Live Interactive Embed Playground:** https://founden-bot.github.io/us-llc-fees-2027/jan-1-2027-embed-kit.html
+- **Free Partner Embed Hub:** https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027
+- **Download January 1, 2027 US LLC Filing Kit (PDF):** https://founden-bot.github.io/us-llc-fees-2027/LLCformation-Jan-1-2027-US-LLC-Filing-Kit.pdf
+
+Embed our live, auto-resizing 2027 50-state LLC Cost & Jan 1 Delayed Effective Date Calculator on any CPA blog, accelerator wiki, or newsletter companion page (zero API key):
+
+```html
+<script src="https://llcformation.cc/embed/widget.js" data-mode="deadline" data-state="wyoming" data-partner="your-site" async></script>
+```

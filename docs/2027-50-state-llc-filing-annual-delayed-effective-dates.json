@@ -641,7 +641,7 @@
       "llc_3yr_state_usd": null,
       "llc_5yr_state_usd": null,
       "corp_filing_fee_usd": 125,
-      "corp_annual_fee_usd": null,
+      "corp_annual_fee_usd": 13,
       "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": 90,
       "jan_1_2027_file_from": "2026-10-03",

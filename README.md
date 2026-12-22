@@ -99,6 +99,7 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 - **Remote MCP Server v1.2.0 (22 zero-auth tools, including `compare_form_5472_filers`):** `https://llcformation.cc/api/mcp`
 - **A2A Agent Discovery:** `https://llcformation.cc/.well-known/agent-card.json` and `https://llcformation.cc/.well-known/agent.json`
 - **Open JSON Dataset (all 51 jurisdictions, 22 services & Form 5472 specialists):** `https://llcformation.cc/api/v1/dataset.json`
+- **Free Form 5472 tool (no account, answers stay in your browser):** fill in the IRS's own PDF from a few questions in [English](https://llcformation.cc/form-5472-generator?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool), [Spanish](https://llcformation.cc/es/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool) or [Portuguese](https://llcformation.cc/pt/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool). For tax year 2026 it fills in Form 5472 now; the Form 1120 page is added once the IRS publishes it in January 2027.
 - **Standalone Form 5472 Filers (2027):** 5472Direct ($149 self-send / $199 IRS-faxed; verified code `LLCFORMATION10` for 10% off first filing), US LLC Filings ($299), Form5472.online ($399) -> https://llcformation.cc/non-us-founders/form-5472
 
 ### Permanent Open-Web Reference Sheets (Telegra.ph, CC BY 4.0)

@@ -125,9 +125,9 @@ All 24 house-styled CC BY 4.0 2027 US LLC benchmark reports are archived permane
 - [2027 Vietnam US LLC, Stripe & Form 5472 Guide (VI)](https://archive.org/details/llcformation-2027-vietnam-us-llc-stripe-form-5472-guide-vi) -> [Vietnamese Cost Guide](https://llcformation.cc/vi/chi-phi-thanh-lap-llc-tai-my)
 - [2027 Arabic US LLC, Stripe & Form 5472 Guide (AR)](https://archive.org/details/llcformation-2027-arabic-us-llc-stripe-form-5472-guide-ar) -> [Arabic Cost Guide](https://llcformation.cc/ar/taklifat-tasis-llc-fi-amrika)
 
-### CERN Zenodo DOI v2027.4 (Dec 19, 2026)
+### CERN Zenodo DOI (always the newest edition)
 
-- **DOI:** `10.5281/zenodo.25403108` ([Zenodo Record 25403108](https://zenodo.org/records/25403108), CC BY 4.0)
+- **DOI:** `10.5281/zenodo.25092292` ([Zenodo record](https://zenodo.org/records/25092292), CC BY 4.0)
 - **Bundle (5 PDFs):** US LLC Forms & Signatures Checklist, US LLC Business Bank Account KYC Guide, Korea-US LLC Stripe & Form 5472 Guide (KO), LLC vs S-Corp Tax Break-Even Table, and LLC Service Hidden Fee Audit.
 - **Canonical web guides:** [LLC Checklist](https://llcformation.cc/llc-checklist) | [LLC Business Bank Account](https://llcformation.cc/llc-business-bank-account) | [South Korea Stripe & LLC Guide](https://llcformation.cc/non-us-founders/stripe/south-korea) | [S-Corp vs LLC](https://llcformation.cc/s-corp-vs-llc)
 

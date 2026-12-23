@@ -29,7 +29,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Alabama lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/alabama",
       "best_service_url": "https://llcformation.cc/best-llc-service/alabama",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "AK",
@@ -52,7 +53,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Alaska forms the LLC when its filing is accepted, with no later start date, so file on or after 1 Jan 2027 for a January 1, 2027 start.",
       "state_fee_table_url": "https://llcformation.cc/states/alaska",
       "best_service_url": "https://llcformation.cc/best-llc-service/alaska",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "AZ",
@@ -75,7 +77,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Arizona lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/arizona",
       "best_service_url": "https://llcformation.cc/best-llc-service/arizona",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "AR",
@@ -98,7 +101,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Arkansas lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/arkansas",
       "best_service_url": "https://llcformation.cc/best-llc-service/arkansas",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "CA",
@@ -121,7 +125,8 @@
       "dec_to_jan1_filing_tip": "High ($800): a California LLC that exists on any day of 2026 can owe the $800 annual tax for 2026, plus a 2026 federal return. California forms the LLC when its filing is accepted, with no later start date, so file on or after 1 Jan 2027 for a January 1, 2027 start.",
       "state_fee_table_url": "https://llcformation.cc/states/california",
       "best_service_url": "https://llcformation.cc/best-llc-service/california",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "CO",
@@ -144,7 +149,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Colorado lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/colorado",
       "best_service_url": "https://llcformation.cc/best-llc-service/colorado",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "CT",
@@ -167,7 +173,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Connecticut forms the LLC when its filing is accepted, with no later start date, so file on or after 1 Jan 2027 for a January 1, 2027 start.",
       "state_fee_table_url": "https://llcformation.cc/states/connecticut",
       "best_service_url": "https://llcformation.cc/best-llc-service/connecticut",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "DE",
@@ -190,7 +197,8 @@
       "dec_to_jan1_filing_tip": "High ($400): a Delaware LLC that exists on any day of 2026 owes the $400 annual LLC tax for 2026. Delaware lets a filing take effect up to 180 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/delaware",
       "best_service_url": "https://llcformation.cc/best-llc-service/delaware",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "DC",
@@ -213,7 +221,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. District of Columbia lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/district-of-columbia",
       "best_service_url": "https://llcformation.cc/best-llc-service/district-of-columbia",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "FL",
@@ -226,7 +235,7 @@
       "llc_year1_state_usd": 263.75,
       "llc_3yr_state_usd": 541.25,
       "llc_5yr_state_usd": 818.75,
-      "corp_filing_fee_usd": 35,
+      "corp_filing_fee_usd": 70,
       "corp_annual_fee_usd": 150,
       "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": 90,
@@ -236,7 +245,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Florida lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/florida",
       "best_service_url": "https://llcformation.cc/best-llc-service/florida",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "GA",
@@ -259,7 +269,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Georgia lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/georgia",
       "best_service_url": "https://llcformation.cc/best-llc-service/georgia",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "HI",
@@ -267,13 +278,13 @@
       "slug": "hawaii",
       "verified_on": "2026-11-30",
       "llc_complete": true,
-      "llc_filing_fee_usd": 50,
+      "llc_filing_fee_usd": 51,
       "llc_annual_fee_usd": 12.5,
-      "llc_year1_state_usd": 62.5,
-      "llc_3yr_state_usd": 87.5,
-      "llc_5yr_state_usd": 112.5,
-      "corp_filing_fee_usd": 50,
-      "corp_annual_fee_usd": 15,
+      "llc_year1_state_usd": 63.5,
+      "llc_3yr_state_usd": 88.5,
+      "llc_5yr_state_usd": 113.5,
+      "corp_filing_fee_usd": 51,
+      "corp_annual_fee_usd": 12.5,
       "delayed_effective_date_supported": false,
       "delayed_effective_date_max_days": 0,
       "jan_1_2027_file_from": "2027-01-01",
@@ -282,7 +293,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Hawaii forms the LLC when its filing is accepted, with no later start date, so file on or after 1 Jan 2027 for a January 1, 2027 start.",
       "state_fee_table_url": "https://llcformation.cc/states/hawaii",
       "best_service_url": "https://llcformation.cc/best-llc-service/hawaii",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "ID",
@@ -305,7 +317,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Idaho lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/idaho",
       "best_service_url": "https://llcformation.cc/best-llc-service/idaho",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "IL",
@@ -320,15 +333,16 @@
       "llc_5yr_state_usd": 525,
       "corp_filing_fee_usd": 150,
       "corp_annual_fee_usd": 75,
-      "delayed_effective_date_supported": null,
-      "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Illinois lets a filing take effect is not confirmed here yet: its filing form says.",
+      "delayed_effective_date_supported": true,
+      "delayed_effective_date_max_days": 60,
+      "jan_1_2027_file_from": "2026-11-02",
+      "delayed_effective_date_source_url": "https://www.ilga.gov/legislation/ilcs/documents/080501800K5-5.htm",
+      "delayed_effective_date_source_quote": "or at any later time, not more than 60 days after the filing of the articles of organization, specified in the articles of organization.",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Illinois lets a filing take effect up to 60 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/illinois",
       "best_service_url": "https://llcformation.cc/best-llc-service/illinois",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "IN",
@@ -351,7 +365,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Indiana lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/indiana",
       "best_service_url": "https://llcformation.cc/best-llc-service/indiana",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "IA",
@@ -366,15 +381,16 @@
       "llc_5yr_state_usd": 125,
       "corp_filing_fee_usd": 50,
       "corp_annual_fee_usd": 30,
-      "delayed_effective_date_supported": null,
-      "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Iowa lets a filing take effect is not confirmed here yet: its filing form says.",
+      "delayed_effective_date_supported": true,
+      "delayed_effective_date_max_days": 90,
+      "jan_1_2027_file_from": "2026-10-03",
+      "delayed_effective_date_source_url": "https://www.legis.iowa.gov/docs/code/489.207.pdf",
+      "delayed_effective_date_source_quote": "At a specified delayed effective date and time, which may not be more than ninety days after the date of filing.",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Iowa lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/iowa",
       "best_service_url": "https://llcformation.cc/best-llc-service/iowa",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "KS",
@@ -397,7 +413,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Kansas lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/kansas",
       "best_service_url": "https://llcformation.cc/best-llc-service/kansas",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "KY",
@@ -420,7 +437,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Kentucky lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/kentucky",
       "best_service_url": "https://llcformation.cc/best-llc-service/kentucky",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "LA",
@@ -443,7 +461,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Louisiana lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/louisiana",
       "best_service_url": "https://llcformation.cc/best-llc-service/louisiana",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "ME",
@@ -466,7 +485,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Maine lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/maine",
       "best_service_url": "https://llcformation.cc/best-llc-service/maine",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "MD",
@@ -481,15 +501,16 @@
       "llc_5yr_state_usd": 1600,
       "corp_filing_fee_usd": 120,
       "corp_annual_fee_usd": 300,
-      "delayed_effective_date_supported": null,
+      "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Maryland lets a filing take effect is not confirmed here yet: its filing form says.",
+      "jan_1_2027_file_from": "2026-01-01",
+      "delayed_effective_date_source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=4A-202&enactments=false",
+      "delayed_effective_date_source_quote": "at the time when the Department accepts the articles of organization for record or at a later time specified in the articles",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Maryland lets a filing name a later day to take effect and its law sets no limit, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/maryland",
       "best_service_url": "https://llcformation.cc/best-llc-service/maryland",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": true
     },
     {
       "code": "MA",
@@ -497,22 +518,23 @@
       "slug": "massachusetts",
       "verified_on": "2026-11-30",
       "llc_complete": true,
-      "llc_filing_fee_usd": 500,
-      "llc_annual_fee_usd": 500,
-      "llc_year1_state_usd": 1000,
-      "llc_3yr_state_usd": 2000,
-      "llc_5yr_state_usd": 3000,
+      "llc_filing_fee_usd": 520,
+      "llc_annual_fee_usd": 520,
+      "llc_year1_state_usd": 1040,
+      "llc_3yr_state_usd": 2080,
+      "llc_5yr_state_usd": 3120,
       "corp_filing_fee_usd": 265,
       "corp_annual_fee_usd": 566,
-      "delayed_effective_date_supported": null,
+      "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Massachusetts lets a filing take effect is not confirmed here yet: its filing form says.",
+      "jan_1_2027_file_from": "2026-01-01",
+      "delayed_effective_date_source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter156c/Section12",
+      "delayed_effective_date_source_quote": "or at any later date specified in the certificate of organization",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Massachusetts lets a filing name a later day to take effect and its law sets no limit, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/massachusetts",
       "best_service_url": "https://llcformation.cc/best-llc-service/massachusetts",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": true
     },
     {
       "code": "MI",
@@ -535,7 +557,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Michigan lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/michigan",
       "best_service_url": "https://llcformation.cc/best-llc-service/michigan",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "MN",
@@ -558,7 +581,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Minnesota forms the LLC when its filing is accepted, with no later start date, so file on or after 1 Jan 2027 for a January 1, 2027 start.",
       "state_fee_table_url": "https://llcformation.cc/states/minnesota",
       "best_service_url": "https://llcformation.cc/best-llc-service/minnesota",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "MS",
@@ -581,7 +605,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Mississippi lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/mississippi",
       "best_service_url": "https://llcformation.cc/best-llc-service/mississippi",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "MO",
@@ -604,7 +629,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Missouri lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/missouri",
       "best_service_url": "https://llcformation.cc/best-llc-service/missouri",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "MT",
@@ -627,7 +653,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Montana lets a filing take effect is not confirmed here yet: its filing form says.",
       "state_fee_table_url": "https://llcformation.cc/states/montana",
       "best_service_url": "https://llcformation.cc/best-llc-service/montana",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "NE",
@@ -650,7 +677,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and puts Nebraska's three-week newspaper publication window in 2027. Nebraska lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/nebraska",
       "best_service_url": "https://llcformation.cc/best-llc-service/nebraska",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "NV",
@@ -665,15 +693,16 @@
       "llc_5yr_state_usd": 1975,
       "corp_filing_fee_usd": 225,
       "corp_annual_fee_usd": 650,
-      "delayed_effective_date_supported": null,
+      "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Nevada lets a filing take effect is not confirmed here yet: its filing form says.",
+      "jan_1_2027_file_from": "2026-01-01",
+      "delayed_effective_date_source_url": "https://www.leg.state.nv.us/nrs/nrs-086.html",
+      "delayed_effective_date_source_quote": "upon the filing of the articles of organization with the Secretary of State or upon a later date specified in the articles of organization",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Nevada lets a filing name a later day to take effect and its law sets no limit, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/nevada",
       "best_service_url": "https://llcformation.cc/best-llc-service/nevada",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": true
     },
     {
       "code": "NH",
@@ -696,7 +725,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. New Hampshire lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/new-hampshire",
       "best_service_url": "https://llcformation.cc/best-llc-service/new-hampshire",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "NJ",
@@ -711,15 +741,16 @@
       "llc_5yr_state_usd": 475,
       "corp_filing_fee_usd": 100,
       "corp_annual_fee_usd": 575,
-      "delayed_effective_date_supported": null,
+      "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead New Jersey lets a filing take effect is not confirmed here yet: its filing form says.",
+      "jan_1_2027_file_from": "2026-01-01",
+      "delayed_effective_date_source_url": "https://pub.njleg.gov/bills/2012/PL12/50_.HTM",
+      "delayed_effective_date_source_quote": "a record delivered to the filing office for filing under this act may specify a delayed effective date.",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. New Jersey lets a filing name a later day to take effect and its law sets no limit, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/new-jersey",
       "best_service_url": "https://llcformation.cc/best-llc-service/new-jersey",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": true
     },
     {
       "code": "NM",
@@ -732,17 +763,18 @@
       "llc_year1_state_usd": 50,
       "llc_3yr_state_usd": 50,
       "llc_5yr_state_usd": 50,
-      "corp_filing_fee_usd": null,
-      "corp_annual_fee_usd": null,
-      "delayed_effective_date_supported": null,
+      "corp_filing_fee_usd": 125,
+      "corp_annual_fee_usd": 62.5,
+      "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead New Mexico lets a filing take effect is not confirmed here yet: its filing form says.",
+      "jan_1_2027_file_from": "2026-01-01",
+      "delayed_effective_date_source_url": "https://nmonesource.com/nmos/nmsa/en/4400/1/document.do",
+      "delayed_effective_date_source_quote": "or at any later date or time specified in the articles of organization",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. New Mexico lets a filing name a later day to take effect and its law sets no limit, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/new-mexico",
       "best_service_url": "https://llcformation.cc/best-llc-service/new-mexico",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": true
     },
     {
       "code": "NY",
@@ -765,7 +797,8 @@
       "dec_to_jan1_filing_tip": "Medium: a January 1, 2027 start puts the newspaper publication and the first federal return in 2027. New York lets a filing take effect up to 60 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/new-york",
       "best_service_url": "https://llcformation.cc/best-llc-service/new-york",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "NC",
@@ -788,7 +821,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. North Carolina lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/north-carolina",
       "best_service_url": "https://llcformation.cc/best-llc-service/north-carolina",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "ND",
@@ -811,7 +845,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. North Dakota lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/north-dakota",
       "best_service_url": "https://llcformation.cc/best-llc-service/north-dakota",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "OH",
@@ -834,7 +869,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Ohio lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/ohio",
       "best_service_url": "https://llcformation.cc/best-llc-service/ohio",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "OK",
@@ -849,15 +885,16 @@
       "llc_5yr_state_usd": 225,
       "corp_filing_fee_usd": 50,
       "corp_annual_fee_usd": 10,
-      "delayed_effective_date_supported": null,
-      "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Oklahoma lets a filing take effect is not confirmed here yet: its filing form says.",
+      "delayed_effective_date_supported": true,
+      "delayed_effective_date_max_days": 90,
+      "jan_1_2027_file_from": "2026-10-03",
+      "delayed_effective_date_source_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os18.pdf",
+      "delayed_effective_date_source_quote": "Unless a future effective date or time, which shall be a specified date or time not later than ninety (90) days after the filing, is provided in the articles, articles of organization",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Oklahoma lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/oklahoma",
       "best_service_url": "https://llcformation.cc/best-llc-service/oklahoma",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "OR",
@@ -880,7 +917,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Oregon lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/oregon",
       "best_service_url": "https://llcformation.cc/best-llc-service/oregon",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "PA",
@@ -895,15 +933,16 @@
       "llc_5yr_state_usd": 160,
       "corp_filing_fee_usd": 125,
       "corp_annual_fee_usd": 7,
-      "delayed_effective_date_supported": null,
+      "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Pennsylvania lets a filing take effect is not confirmed here yet: its filing form says.",
+      "jan_1_2027_file_from": "2026-01-01",
+      "delayed_effective_date_source_url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/15/00.001.036.000..HTM",
+      "delayed_effective_date_source_quote": "at a specified delayed effective date and:",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Pennsylvania lets a filing name a later day to take effect and its law sets no limit, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/pennsylvania",
       "best_service_url": "https://llcformation.cc/best-llc-service/pennsylvania",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": true
     },
     {
       "code": "RI",
@@ -911,13 +950,13 @@
       "slug": "rhode-island",
       "verified_on": "2026-11-30",
       "llc_complete": true,
-      "llc_filing_fee_usd": 150,
-      "llc_annual_fee_usd": 450,
-      "llc_year1_state_usd": 600,
-      "llc_3yr_state_usd": 1500,
-      "llc_5yr_state_usd": 2400,
-      "corp_filing_fee_usd": 230,
-      "corp_annual_fee_usd": 450,
+      "llc_filing_fee_usd": 156,
+      "llc_annual_fee_usd": 452.5,
+      "llc_year1_state_usd": 608.5,
+      "llc_3yr_state_usd": 1513.5,
+      "llc_5yr_state_usd": 2418.5,
+      "corp_filing_fee_usd": 238,
+      "corp_annual_fee_usd": 452.5,
       "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": 90,
       "jan_1_2027_file_from": "2026-10-03",
@@ -926,7 +965,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Rhode Island lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/rhode-island",
       "best_service_url": "https://llcformation.cc/best-llc-service/rhode-island",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "SC",
@@ -939,7 +979,7 @@
       "llc_year1_state_usd": 110,
       "llc_3yr_state_usd": 110,
       "llc_5yr_state_usd": 110,
-      "corp_filing_fee_usd": 125,
+      "corp_filing_fee_usd": 135,
       "corp_annual_fee_usd": 25,
       "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": 90,
@@ -949,7 +989,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. South Carolina lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/south-carolina",
       "best_service_url": "https://llcformation.cc/best-llc-service/south-carolina",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "SD",
@@ -972,7 +1013,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. South Dakota lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/south-dakota",
       "best_service_url": "https://llcformation.cc/best-llc-service/south-dakota",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "TN",
@@ -995,7 +1037,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Tennessee lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/tennessee",
       "best_service_url": "https://llcformation.cc/best-llc-service/tennessee",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "TX",
@@ -1018,7 +1061,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Texas lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/texas",
       "best_service_url": "https://llcformation.cc/best-llc-service/texas",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "UT",
@@ -1041,7 +1085,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Utah lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/utah",
       "best_service_url": "https://llcformation.cc/best-llc-service/utah",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "VT",
@@ -1064,7 +1109,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Vermont lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/vermont",
       "best_service_url": "https://llcformation.cc/best-llc-service/vermont",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "VA",
@@ -1087,7 +1133,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Virginia lets a filing take effect at most 15 days later, so file on or after 17 Dec 2026 for a January 1, 2027 start.",
       "state_fee_table_url": "https://llcformation.cc/states/virginia",
       "best_service_url": "https://llcformation.cc/best-llc-service/virginia",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "WA",
@@ -1095,12 +1142,12 @@
       "slug": "washington",
       "verified_on": "2026-11-30",
       "llc_complete": true,
-      "llc_filing_fee_usd": 180,
+      "llc_filing_fee_usd": 200,
       "llc_annual_fee_usd": 70,
-      "llc_year1_state_usd": 250,
-      "llc_3yr_state_usd": 390,
-      "llc_5yr_state_usd": 530,
-      "corp_filing_fee_usd": 180,
+      "llc_year1_state_usd": 270,
+      "llc_3yr_state_usd": 410,
+      "llc_5yr_state_usd": 550,
+      "corp_filing_fee_usd": 200,
       "corp_annual_fee_usd": 70,
       "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": 90,
@@ -1110,7 +1157,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Washington lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/washington",
       "best_service_url": "https://llcformation.cc/best-llc-service/washington",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "WV",
@@ -1118,13 +1166,13 @@
       "slug": "west-virginia",
       "verified_on": "2026-11-30",
       "llc_complete": true,
-      "llc_filing_fee_usd": 100,
-      "llc_annual_fee_usd": 25,
-      "llc_year1_state_usd": 125,
-      "llc_3yr_state_usd": 175,
-      "llc_5yr_state_usd": 225,
-      "corp_filing_fee_usd": 100,
-      "corp_annual_fee_usd": 25,
+      "llc_filing_fee_usd": 101,
+      "llc_annual_fee_usd": 26,
+      "llc_year1_state_usd": 127,
+      "llc_3yr_state_usd": 179,
+      "llc_5yr_state_usd": 231,
+      "corp_filing_fee_usd": 101,
+      "corp_annual_fee_usd": 26,
       "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": 90,
       "jan_1_2027_file_from": "2026-10-03",
@@ -1133,7 +1181,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. West Virginia lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/west-virginia",
       "best_service_url": "https://llcformation.cc/best-llc-service/west-virginia",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "WI",
@@ -1156,7 +1205,8 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Wisconsin lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/wisconsin",
       "best_service_url": "https://llcformation.cc/best-llc-service/wisconsin",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     },
     {
       "code": "WY",
@@ -1179,8 +1229,9 @@
       "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Wyoming lets a filing take effect up to 90 days later, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/wyoming",
       "best_service_url": "https://llcformation.cc/best-llc-service/wyoming",
-      "matcher_url": "https://llcformation.cc/matcher"
+      "matcher_url": "https://llcformation.cc/matcher",
+      "delayed_effective_date_no_limit_in_law": false
     }
   ],
-  "updated_on": "2026-12-20"
+  "updated_on": "2026-12-23"
 }

@@ -63,7 +63,7 @@ Query verified 2027 state fees, 5-year service totals, and formation deals direc
 
 ## v2027.3 Update (December 9, 2026): delayed effective dates from each state's own law
 
-The longest delay a state allows before an LLC's start date is now quoted from that state's own statute or filing office for 41 of 51 jurisdictions, with the address of the page in `delayed_effective_date_source_url`. California, Alaska, Connecticut, Hawaii and Minnesota allow no later start date on the articles, so a January 1, 2027 start means filing on or after January 1. Utah allows 90 days, not 60. A state whose limit is not yet confirmed is left blank rather than guessed.
+The longest delay a state allows before an LLC's start date is now quoted from that state's own statute or filing office for 50 of 51 jurisdictions, with the address of the page in `delayed_effective_date_source_url`. California, Alaska, Connecticut, Hawaii and Minnesota allow no later start date on the articles, so a January 1, 2027 start means filing on or after January 1. Utah allows 90 days, not 60. Maryland, Massachusetts, Nevada, New Jersey, New Mexico and Pennsylvania allow any later date: their law sets no limit. Only Montana is not confirmed yet, and it is left blank rather than guessed. (Updated 23 December 2026, with the fees: every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Washington $20, Massachusetts $20 (on the yearly report too), Rhode Island $6 ($8 for a corporation, $2.50 on a report), Hawaii $1, West Virginia $1. Card and portal payment charges are not.)
 
 ## v2027.2 Update: 50-State Filing, Annual Report & Delayed-Effective-Date Dataset
 

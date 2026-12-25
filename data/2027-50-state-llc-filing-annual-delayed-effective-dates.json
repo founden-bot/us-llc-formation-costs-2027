@@ -663,8 +663,8 @@
       "verified_on": "2026-11-30",
       "llc_complete": false,
       "llc_filing_fee_usd": 125,
-      "llc_annual_fee_usd": 15,
-      "llc_year1_state_usd": 140,
+      "llc_annual_fee_usd": 12.5,
+      "llc_year1_state_usd": 137.5,
       "llc_3yr_state_usd": null,
       "llc_5yr_state_usd": null,
       "corp_filing_fee_usd": 125,
@@ -1233,5 +1233,5 @@
       "delayed_effective_date_no_limit_in_law": false
     }
   ],
-  "updated_on": "2026-12-24"
+  "updated_on": "2026-12-25"
 }

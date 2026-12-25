@@ -7,6 +7,12 @@ Interactive tools on LLCformation.cc:
 - **[50-State 3-Year LLC Cost Calculator](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027):** Compare your home state vs. Wyoming, Delaware, and New Mexico.
 - **[2027 S-Corp Tax Savings Calculator](https://llcformation.cc/s-corp-vs-llc?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027):** Live 2027 SSA wage base ($192,300) and Form 2553 break-even calculator.
 - **[Guía en Español (Latinoamérica y España 2027)](https://llcformation.cc/es?ref=gh-costs-2027):** Crear LLC en EE. UU. sin SSN desde México, España, Argentina y Colombia.
+- **[Do I Need an LLC? (2027 Decision Checker)](https://llcformation.cc/do-i-need-an-llc?utm_source=github&utm_medium=readme&utm_campaign=costs-2027):** Compare staying a sole proprietor vs forming an LLC, electing S-corp status, or starting a Delaware C-corp using real 50-state fees.
+- **[2026-2027 All-in-One LLC Tax Calculator](https://llcformation.cc/llc-tax-calculator?utm_source=github&utm_medium=readme&utm_campaign=costs-2027):** Side-by-side Default LLC vs S-Corp vs C-Corp federal tax calculator (IRS Rev. Proc. 2025-32 & 2026-35) plus mandatory annual state LLC fees.
+- **[LLC Bookkeeping & Accounting Stack Matcher](https://llcformation.cc/llc-bookkeeping?utm_source=github&utm_medium=readme&utm_campaign=costs-2027):** Match your LLC structure and volume to verified bookkeeping, payroll, and sales-tax tools with IRS Publication 583 record-retention checklists.
+- **[Non-US Founder LLC Tax & Form 5472 Checker](https://llcformation.cc/non-us-founders/llc-tax-checker?utm_source=github&utm_medium=readme&utm_campaign=costs-2027):** Check ETBUS, Form 5472, Form 1040-NR, Form 1065/1446, W-8BEN vs W-8BEN-E, ITIN, and BEA Form BE-13.
+- **[Form 1040-ES Quarterly Taxes](https://llcformation.cc/llc-quarterly-taxes?utm_source=github&utm_medium=readme&utm_campaign=costs-2027) · [Multi-Member K-1 Split](https://llcformation.cc/multi-member-llc-taxes?utm_source=github&utm_medium=readme&utm_campaign=costs-2027) · [Employer Payroll & State SUI (38 Confirmed States)](https://llcformation.cc/how-to-hire-employees-with-an-llc?utm_source=github&utm_medium=readme&utm_campaign=costs-2027)**
+- **[Zero-Auth Remote MCP Server (38 Tools)](https://llcformation.cc/api/mcp):** Connect Claude, ChatGPT, or Cursor directly to verified 2027 US LLC fees and calculators (`/.well-known/mcp/server-card.json`).
 
 
 ## January 1, 2027 Founder Corridor Playbooks & Embeddable 50-State Widget (CC BY 4.0)

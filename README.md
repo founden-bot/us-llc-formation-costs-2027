@@ -1,5 +1,8 @@
 # 2027 US LLC & C-Corp Formation Costs: 4 Playbooks & Open Dataset (CC BY 4.0)
 
+> **Interactive 2027 Calculator & Shareable PNG Cards:** Run all 50 states + DC (DIY fees, registered agent, annual report due dates & S-Corp break-even) at https://llcformation.cc/llc-cost-calculator · Machine-readable feeds (CC BY 4.0): `https://llcformation.cc/api/v1/true-cost-2027.md` | `.json` | `.csv` · Q1 2027 Launch Kit ($29): https://llcformation.cc/q1-launch-kit
+
+
 Primary-source verified 2027 US LLC and C-Corp filing fees, annual reports, minimum franchise taxes, 5-year formation service renewal totals across 21 providers, and IRS S-Corp break-even math. Maintained by [LLCformation.cc](https://llcformation.cc/?ref=gh-costs-2027).
 
 Interactive tools on LLCformation.cc:

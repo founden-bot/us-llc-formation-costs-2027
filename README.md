@@ -163,3 +163,12 @@ Embed our live, auto-resizing 2027 50-state LLC Cost & Jan 1 Delayed Effective D
 ```html
 <script src="https://llcformation.cc/embed/widget.js" data-mode="deadline" data-state="wyoming" data-partner="your-site" async></script>
 ```
+
+
+## January 1, 2027 Multilingual Delayed-Effective-Date Guides & Calculators (ES, PT, FR, DE, AR, KO, JA, ZH)
+
+- **Español (Latinoamérica y España):** [Calculadora interactiva 1 de enero 2027](https://founden-bot.github.io/us-llc-fees-2027/es-enero-2027.html) · [Guía PDF 2 páginas](https://founden-bot.github.io/us-llc-fees-2027/guia-llc-eeuu-1-enero-2027-latam-espana.pdf) · [LLCformation.cc/es#enero-2027](https://llcformation.cc/es?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-es#enero-2027)
+- **Português (Brasil e Portugal):** [Calculadora interativa 1º de janeiro 2027](https://founden-bot.github.io/us-llc-fees-2027/pt-janeiro-2027.html) · [Guia PDF 2 páginas](https://founden-bot.github.io/us-llc-fees-2027/guia-llc-eua-1-janeiro-2027-brasil-portugal.pdf) · [LLCformation.cc/pt](https://llcformation.cc/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-pt#janeiro-2027)
+- **Français:** [Calculateur interactif](https://founden-bot.github.io/us-llc-fees-2027/fr-janvier-2027.html) · [Guide PDF 2 pages](https://founden-bot.github.io/us-llc-fees-2027/guide-llc-usa-1-janvier-2027-francophone.pdf) · [LLCformation.cc/fr](https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-fr#janvier-2027)
+- **Deutsch:** [Interaktiver Rechner](https://founden-bot.github.io/us-llc-fees-2027/de-januar-2027.html) · [PDF-Leitfaden 2 Seiten](https://founden-bot.github.io/us-llc-fees-2027/us-llc-gruenden-1-januar-2027-dach.pdf) · [LLCformation.cc/de](https://llcformation.cc/de/us-llc-gruenden-kosten?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-de#januar-2027)
+- **Multilingual Dataset (CC BY 4.0, 8 languages):** [Hugging Face `llcformation/us-llc-jan1-2027-multilingual-latam-eu-guide`](https://huggingface.co/datasets/llcformation/us-llc-jan1-2027-multilingual-latam-eu-guide)

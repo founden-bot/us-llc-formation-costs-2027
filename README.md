@@ -144,7 +144,7 @@ All 24 house-styled CC BY 4.0 2027 US LLC benchmark reports are archived permane
 - [2027 LLC vs S-Corp Tax Break-Even Table & Form 2553 March 15 Deadline](https://archive.org/details/llcformation-2027-llc-vs-scorp-tax-break-even-table) -> [Live LLC vs S-Corp Guide](https://llcformation.cc/s-corp-vs-llc)
 - [2027 LLC Formation Service Hidden-Fee & Year-2 Renewal Audit](https://archive.org/details/llcformation-2027-llc-service-hidden-fee-audit) -> [5-Year Service Comparison](https://llcformation.cc/cheapest-llc-formation-service)
 - [2027 Vietnam US LLC, Stripe & Form 5472 Guide (VI)](https://archive.org/details/llcformation-2027-vietnam-us-llc-stripe-form-5472-guide-vi) -> [Vietnamese Cost Guide](https://llcformation.cc/vi/chi-phi-thanh-lap-llc-tai-my)
-- [2027 Arabic US LLC, Stripe & Form 5472 Guide (AR)](https://archive.org/details/llcformation-2027-arabic-us-llc-stripe-form-5472-guide-ar) -> [Arabic Cost Guide](https://llcformation.cc/ar/taklifat-tasis-llc-fi-amrika)
+- [2027 Arabic US LLC, Stripe & Form 5472 Guide (AR)](https://archive.org/details/llcformation-2027-arabic-us-llc-stripe-form-5472-guide-ar) -> [Arabic Cost Guide](https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika)
 
 ### CERN Zenodo DOI (always the newest edition)
 

@@ -645,16 +645,16 @@
       "llc_5yr_state_usd": 135,
       "corp_filing_fee_usd": 35,
       "corp_annual_fee_usd": 20,
-      "delayed_effective_date_supported": null,
+      "delayed_effective_date_supported": true,
       "delayed_effective_date_max_days": null,
-      "jan_1_2027_file_from": null,
-      "delayed_effective_date_source_url": null,
-      "delayed_effective_date_source_quote": null,
-      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. How far ahead Montana lets a filing take effect is not confirmed here yet: its filing form says.",
+      "jan_1_2027_file_from": "2026-01-01",
+      "delayed_effective_date_source_url": "https://archive.legmt.gov/bills/mca/title_0350/chapter_0080/part_0020/section_0010/0350-0080-0020-0010.html",
+      "delayed_effective_date_source_quote": "Unless a delayed effective date is specified, the existence of a limited liability company begins when the articles of organization are filed.",
+      "dec_to_jan1_filing_tip": "A January 1, 2027 start avoids a 2026 federal tax year and, for a foreign-owned single-member LLC, a 2026 Form 5472. Montana lets a filing name a later day to take effect and its law sets no limit, so a filing on any December day can start on January 1, 2027.",
       "state_fee_table_url": "https://llcformation.cc/states/montana",
       "best_service_url": "https://llcformation.cc/best-llc-service/montana",
       "matcher_url": "https://llcformation.cc/matcher",
-      "delayed_effective_date_no_limit_in_law": false
+      "delayed_effective_date_no_limit_in_law": true
     },
     {
       "code": "NE",

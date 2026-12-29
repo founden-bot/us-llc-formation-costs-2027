@@ -49,7 +49,7 @@
 | [Minnesota](https://llcformation.cc/states/minnesota) | MN | $155 | $0 | December 31 each year, starting the year after it was formed | $155 | No later date | sos.mn.gov | 2026-11-30 |
 | [Mississippi](https://llcformation.cc/states/mississippi) | MS | $50 | $0 | April 15 each year | $50 | Up to 90d ahead | sos.ms.gov | 2026-11-30 |
 | [Missouri](https://llcformation.cc/states/missouri) | MO | $50 | $0 | No LLC annual report | $50 | Up to 90d ahead | sos.mo.gov | 2026-11-30 |
-| [Montana](https://llcformation.cc/states/montana) | MT | $35 | $20 | April 15 each year. Filed by then, it is free in 2027 | $135 | Not confirmed | sosmt.gov | 2026-11-30 |
+| [Montana](https://llcformation.cc/states/montana) | MT | $35 | $20 | April 15 each year. Filed by then, it is free in 2027 | $135 | Any later date | sosmt.gov | 2026-11-30 |
 | [Nebraska](https://llcformation.cc/states/nebraska) | NE | $125 | $12.50 | April 1 of every odd-numbered year | Not confirmed | Up to 90d ahead | sos.nebraska.gov | 2026-11-30 |
 | [Nevada](https://llcformation.cc/states/nevada) | NV | $225 | $350 | Each year by the last day of the month it was formed in | $1,975 | Any later date | bizhub.nv.gov | 2026-11-30 |
 | [New Hampshire](https://llcformation.cc/states/new-hampshire) | NH | $102 | $102 | April 1 each year | $612 | Up to 90d ahead | sos.nh.gov | 2026-12-23 |

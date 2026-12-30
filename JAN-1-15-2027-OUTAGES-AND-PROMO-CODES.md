@@ -35,3 +35,6 @@ Full live code checker (including providers with no checkout code box): https://
 - **50-state resale certificate directory (Shopify / Amazon / wholesale):** https://llcformation.cc/resale-certificate?utm_source=github&utm_campaign=jan1_peak_2027
 
 *Disclosure: Maintained by LLCformation.cc. Some links on LLCformation.cc are partner links that may earn a commission. All fees and rules come directly from official state and IRS publications; not legal or tax advice.*
+
+### Update (Dec 30, 2026): 8th Verified Code (ITIN / Form W-7)
+- **The ITIN (ITIN / Form W-7 application):** `LLCFORMATION` -> **$50 off** ($348 down to **$298**, verified live in cart Dec 30, 2026). Full Form W-7 filler & comparison: https://llcformation.cc/form-w-7?utm_source=github&utm_medium=guide&utm_campaign=itin_2027_50off

@@ -1,5 +1,7 @@
 # 2027 US LLC & C-Corp Formation Costs: 4 Playbooks & Open Dataset (CC BY 4.0)
 
+> **Dec 30, 2026 Jan 1-15 Update:** Live WyoBiz / Sunbiz / IRS EIN portal outage status and 7 cart-verified 2027 promo codes (`LLCFORMATION5`, `LLCFORMATION10`, `LLCFORMATION`) -> [JAN-1-15-2027-OUTAGES-AND-PROMO-CODES.md](./JAN-1-15-2027-OUTAGES-AND-PROMO-CODES.md) | Live tracker: https://llcformation.cc/promo-codes?utm_source=github&utm_campaign=jan1_peak_2027
+
 > **Interactive 2027 Calculator & Shareable PNG Cards:** Run all 50 states + DC (DIY fees, registered agent, annual report due dates & S-Corp break-even) at https://llcformation.cc/llc-cost-calculator · Machine-readable feeds (CC BY 4.0): `https://llcformation.cc/api/v1/true-cost-2027.md` | `.json` | `.csv` · Q1 2027 Launch Kit ($29): https://llcformation.cc/q1-launch-kit
 
 
